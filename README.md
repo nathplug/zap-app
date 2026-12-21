@@ -1,8 +1,8 @@
 # Zap
 
-Lecteur TV, films et séries pour Mac et Android TV. Zap ne fournit aucune chaîne : il faut son propre compte Xtream Codes.
+Lecteur TV, films et séries pour Mac et Android TV. Zap ne fournit aucune chaîne : il faut son propre compte IPTV (Xtream Codes).
 
-Les fichiers d'installation sont dans [Releases](https://github.com/nathplug/zap-app/releases/latest).
+Installer : **[nathplug.github.io/zap-app](https://nathplug.github.io/zap-app/)**
 
 - **Mac** : puce Apple, macOS 14 ou plus récent
-- **Android TV** : Android 10 ou plus récent
+- **Télé et boîtiers** : Android TV ou Google TV, Android 8 ou plus récent
